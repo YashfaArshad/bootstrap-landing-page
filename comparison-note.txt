@@ -1,0 +1,3 @@
+Comparison: Bootstrap vs Plain CSS
+
+For this project, I rebuilt my Week 1 landing page using Bootstrap 5. Compared to plain CSS, Bootstrap made development much faster because it provides ready-made components such as navigation bars, cards, buttons, forms, and modals. The responsive grid system automatically adjusted the layout for different screen sizes, reducing the amount of custom CSS required. However, learning Bootstrap classes and understanding how components work together was initially challenging. With plain CSS, I had full control over every design detail, but it required more code and effort. Overall, Bootstrap improved development speed, consistency, responsiveness, and productivity.
